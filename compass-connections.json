@@ -1,0 +1,19 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "5247f482-7e65-4e2c-afaa-e2897e0a75fb",
+      "favorite": {
+        "name": "cluster0.igf8xlk.mongodb.net"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb+srv://princeverma4865_db_user@cluster0.igf8xlk.mongodb.net/"
+      },
+      "connectionSecrets": "AAGUYvkdbb08FrLwuVZYb7trde/Ex46x/C0qwTtArBpgn8C31FfV2U2fnoflypUE9xaRDdrgnVsBckFpsCKwX+NV2J5OIRB/CxSUI2mS4Uy4A3sr+ZHa5ogRo/YScw=="
+    }
+  ]
+}
