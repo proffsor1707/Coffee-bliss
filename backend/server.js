@@ -1,14 +1,13 @@
 const path = require('path');
-require('dotenv').config({ path: path.join(__dirname, '.env') }); // explicitly load backend/.env
+require('dotenv').config({ path: path.join(__dirname, '.env') }); // load [.env](http://_vscodecontentref_/3)
 const { MongoClient } = require('mongodb');
 const express = require('express');
 const app = express();
 app.use(express.urlencoded({ extended: false }));
 
-// fall back to localhost if the env var wasn't set
+// fallback string to avoid undefined errors
 const uri = process.env.MONGO_URI || 'mongodb://localhost:27017/?directConnection=true';
 const client = new MongoClient(uri);
-let usersColl;
 
 async function main() {
   await client.connect();
